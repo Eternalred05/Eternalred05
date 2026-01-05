@@ -1,16 +1,20 @@
-## Hi there 👋
+# 💻Tech Skills⚔️
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,git" /><br>
 
-<!--
-**Eternalred05/Eternalred05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="https://skillicons.dev/icons?i=github,qt,vscode,eclipse,maven,bash" />
 
-Here are some ideas to get you started:
+##
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="350"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##
+
+# GitHub Stats🛡
+
+![Eternalred05's Stats](https://github-readme-stats.vercel.app/api?username=Eternalred05&theme=merko&show_icons=true&hide_border=true&count_private=true)
+
+
+![](https://nirzak-streak-stats.vercel.app/?user=Eternalred05&theme=merko&hide_border=false)<br/>
+
+
+![Eternalred05's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Eternalred05&theme=merko&show_icons=true&hide_border=true&layout=compact)
+
