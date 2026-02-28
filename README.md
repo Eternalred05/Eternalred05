@@ -1,29 +1,36 @@
 # Hey, I'm Alexandro and welcome to my dev space💻
 
-<img src="https://github.com/Eternalred05/Eternalred05/blob/main/fondo%20pa%20github.gif" width="350"/>
+<img src="https://github.com/Eternalred05/Eternalred05/blob/main/fondo%20pa%20github.gif" width="500"/>
 
 # 💻Tech Skills⚔️
+<img alt="" src="./assets/spiral.png" width="50" align=right>
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,git" /><br>
 
   <img src="https://skillicons.dev/icons?i=github,qt,vscode,eclipse,maven,bash" />
 
 ##
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="350"/>
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500"/>
 
 ##
 
 # GitHub Stats🛡
 
-![Eternalred05's Stats](https://github-readme-stats.vercel.app/api?username=Eternalred05&theme=merko&show_icons=true&hide_border=true&count_private=true)
+<p align="center">
+<a href="https://github.com/Eilen-Fonseca-Garrote">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Eternalred05&show_icons=true&layout=compact&theme=merko&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Eternalred05&layout=compact&hide=html&langs_count=8&theme=merko"/>
+</a>
+</p>
 
 
 ![](https://nirzak-streak-stats.vercel.app/?user=Eternalred05&theme=merko&hide_border=false)<br/>
 
 
-![Eternalred05's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Eternalred05&theme=merko&show_icons=true&hide_border=true&layout=compact)
+
+<img src="https://github.com/Eternalred05/Eternalred05/blob/main/deyuin6-c7ad1dee-e0ae-423c-8e1a-bc4addf550e0.gif" width="500"/>
 
 
-<img src="https://github.com/Eternalred05/Eternalred05/blob/main/deyuin6-c7ad1dee-e0ae-423c-8e1a-bc4addf550e0.gif" width="350"/>
+# _If salt has lost it´s taste, how shall it be salty again?_
 
 
 
