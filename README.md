@@ -1,3 +1,7 @@
+# Hey, I'm Alexandro and welcome to my dev space💻
+
+<img src="https://github.com/Eternalred05/Eternalred05/blob/main/fondo%20pa%20github.gif" width="350"/>
+
 # 💻Tech Skills⚔️
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,git" /><br>
 
@@ -17,4 +21,12 @@
 
 
 ![Eternalred05's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Eternalred05&theme=merko&show_icons=true&hide_border=true&layout=compact)
+
+
+<img src="https://github.com/Eternalred05/Eternalred05/blob/main/deyuin6-c7ad1dee-e0ae-423c-8e1a-bc4addf550e0.gif" width="350"/>
+
+
+
+
+
 
